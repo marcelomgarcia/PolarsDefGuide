@@ -31,7 +31,7 @@
       "console": []
     },
     {
-      "id": "kObJ",
+      "id": "vblA",
       "code_hash": "a64bf23875a6429015cae56663cf3211",
       "outputs": [
         {
@@ -44,7 +44,7 @@
       "console": []
     },
     {
-      "id": "vblA",
+      "id": "bkHC",
       "code_hash": "36eb8d3f12532294e92a5c5da9691246",
       "outputs": [
         {
@@ -57,33 +57,33 @@
       "console": []
     },
     {
-      "id": "bkHC",
+      "id": "lEQa",
       "code_hash": "0683eb75edf76042f0b41a78e74a9745",
       "outputs": [
         {
           "type": "data",
           "data": {
-            "text/html": "<marimo-ui-element object-id='bkHC-0' random-id='00b129a0-57a0-5431-7de3-cf53a379ead0'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;animal&#92;&quot;:&#92;&quot;dolphin&#92;&quot;,&#92;&quot;class&#92;&quot;:&#92;&quot;mammal&#92;&quot;,&#92;&quot;habitat&#92;&quot;:&#92;&quot;oceans/rivers&#92;&quot;,&#92;&quot;diet&#92;&quot;:&#92;&quot;carnivore&#92;&quot;,&#92;&quot;lifespan&#92;&quot;:40,&#92;&quot;status&#92;&quot;:&#92;&quot;least concern&#92;&quot;,&#92;&quot;features&#92;&quot;:&#92;&quot;high intelligence&#92;&quot;,&#92;&quot;weight&#92;&quot;:150},{&#92;&quot;animal&#92;&quot;:&#92;&quot;duck&#92;&quot;,&#92;&quot;class&#92;&quot;:&#92;&quot;bird&#92;&quot;,&#92;&quot;habitat&#92;&quot;:&#92;&quot;wetlands&#92;&quot;,&#92;&quot;diet&#92;&quot;:&#92;&quot;omnivore&#92;&quot;,&#92;&quot;lifespan&#92;&quot;:8,&#92;&quot;status&#92;&quot;:&#92;&quot;least concern&#92;&quot;,&#92;&quot;features&#92;&quot;:&#92;&quot;waterproof feathers&#92;&quot;,&#92;&quot;weight&#92;&quot;:3},{&#92;&quot;animal&#92;&quot;:&#92;&quot;elephant&#92;&quot;,&#92;&quot;class&#92;&quot;:&#92;&quot;mammal&#92;&quot;,&#92;&quot;habitat&#92;&quot;:&#92;&quot;savannah&#92;&quot;,&#92;&quot;diet&#92;&quot;:&#92;&quot;herbivore&#92;&quot;,&#92;&quot;lifespan&#92;&quot;:60,&#92;&quot;status&#92;&quot;:&#92;&quot;endangered&#92;&quot;,&#92;&quot;features&#92;&quot;:&#92;&quot;large ears and trunk&#92;&quot;,&#92;&quot;weight&#92;&quot;:8000},{&#92;&quot;animal&#92;&quot;:&#92;&quot;ibis&#92;&quot;,&#92;&quot;class&#92;&quot;:&#92;&quot;bird&#92;&quot;,&#92;&quot;habitat&#92;&quot;:&#92;&quot;wetlands&#92;&quot;,&#92;&quot;diet&#92;&quot;:&#92;&quot;omnivore&#92;&quot;,&#92;&quot;lifespan&#92;&quot;:16,&#92;&quot;status&#92;&quot;:&#92;&quot;least concern&#92;&quot;,&#92;&quot;features&#92;&quot;:&#92;&quot;long, curved bill&#92;&quot;,&#92;&quot;weight&#92;&quot;:1},{&#92;&quot;animal&#92;&quot;:&#92;&quot;impala&#92;&quot;,&#92;&quot;class&#92;&quot;:&#92;&quot;mammal&#92;&quot;,&#92;&quot;habitat&#92;&quot;:&#92;&quot;savannah&#92;&quot;,&#92;&quot;diet&#92;&quot;:&#92;&quot;herbivore&#92;&quot;,&#92;&quot;lifespan&#92;&quot;:12,&#92;&quot;status&#92;&quot;:&#92;&quot;least concern&#92;&quot;,&#92;&quot;features&#92;&quot;:&#92;&quot;long, curved horns&#92;&quot;,&#92;&quot;weight&#92;&quot;:70},{&#92;&quot;animal&#92;&quot;:&#92;&quot;kudu&#92;&quot;,&#92;&quot;class&#92;&quot;:&#92;&quot;mammal&#92;&quot;,&#92;&quot;habitat&#92;&quot;:&#92;&quot;savannah&#92;&quot;,&#92;&quot;diet&#92;&quot;:&#92;&quot;herbivore&#92;&quot;,&#92;&quot;lifespan&#92;&quot;:15,&#92;&quot;status&#92;&quot;:&#92;&quot;least concern&#92;&quot;,&#92;&quot;features&#92;&quot;:&#92;&quot;spiral horns&#92;&quot;,&#92;&quot;weight&#92;&quot;:250},{&#92;&quot;animal&#92;&quot;:&#92;&quot;narwhal&#92;&quot;,&#92;&quot;class&#92;&quot;:&#92;&quot;mammal&#92;&quot;,&#92;&quot;habitat&#92;&quot;:&#92;&quot;arctic ocean&#92;&quot;,&#92;&quot;diet&#92;&quot;:&#92;&quot;carnivore&#92;&quot;,&#92;&quot;lifespan&#92;&quot;:40,&#92;&quot;status&#92;&quot;:&#92;&quot;near threatened&#92;&quot;,&#92;&quot;features&#92;&quot;:&#92;&quot;long, spiral tusk&#92;&quot;,&#92;&quot;weight&#92;&quot;:null},{&#92;&quot;animal&#92;&quot;:&#92;&quot;panda&#92;&quot;,&#92;&quot;class&#92;&quot;:&#92;&quot;mammal&#92;&quot;,&#92;&quot;habitat&#92;&quot;:&#92;&quot;forests&#92;&quot;,&#92;&quot;diet&#92;&quot;:&#92;&quot;herbivore&#92;&quot;,&#92;&quot;lifespan&#92;&quot;:20,&#92;&quot;status&#92;&quot;:&#92;&quot;vulnerable&#92;&quot;,&#92;&quot;features&#92;&quot;:&#92;&quot;black and white coloration&#92;&quot;,&#92;&quot;weight&#92;&quot;:100},{&#92;&quot;animal&#92;&quot;:&#92;&quot;polar bear&#92;&quot;,&#92;&quot;class&#92;&quot;:&#92;&quot;mammal&#92;&quot;,&#92;&quot;habitat&#92;&quot;:&#92;&quot;arctic&#92;&quot;,&#92;&quot;diet&#92;&quot;:&#92;&quot;carnivore&#92;&quot;,&#92;&quot;lifespan&#92;&quot;:25,&#92;&quot;status&#92;&quot;:&#92;&quot;vulnerable&#92;&quot;,&#92;&quot;features&#92;&quot;:&#92;&quot;thick fur and blubber&#92;&quot;,&#92;&quot;weight&#92;&quot;:720},{&#92;&quot;animal&#92;&quot;:&#92;&quot;ray&#92;&quot;,&#92;&quot;class&#92;&quot;:&#92;&quot;fish&#92;&quot;,&#92;&quot;habitat&#92;&quot;:&#92;&quot;oceans&#92;&quot;,&#92;&quot;diet&#92;&quot;:&#92;&quot;carnivore&#92;&quot;,&#92;&quot;lifespan&#92;&quot;:20,&#92;&quot;status&#92;&quot;:&#92;&quot;&#92;&quot;,&#92;&quot;features&#92;&quot;:&#92;&quot;flat, disc-shaped body&#92;&quot;,&#92;&quot;weight&#92;&quot;:90}]&quot;' data-total-rows='10' data-total-columns='8' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='true' data-page-size='10' data-field-types='[[&quot;animal&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;class&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;habitat&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;diet&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;lifespan&quot;,[&quot;integer&quot;,&quot;i64&quot;]],[&quot;status&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;features&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;weight&quot;,[&quot;integer&quot;,&quot;i64&quot;]]]' data-show-filters='true' data-show-download='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='true' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+            "text/html": "<marimo-ui-element object-id='lEQa-0' random-id='ec80ac47-886b-6522-2604-a6a6cbe6807e'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;animal&#92;&quot;:&#92;&quot;dolphin&#92;&quot;,&#92;&quot;class&#92;&quot;:&#92;&quot;mammal&#92;&quot;,&#92;&quot;habitat&#92;&quot;:&#92;&quot;oceans/rivers&#92;&quot;,&#92;&quot;diet&#92;&quot;:&#92;&quot;carnivore&#92;&quot;,&#92;&quot;lifespan&#92;&quot;:40,&#92;&quot;status&#92;&quot;:&#92;&quot;least concern&#92;&quot;,&#92;&quot;features&#92;&quot;:&#92;&quot;high intelligence&#92;&quot;,&#92;&quot;weight&#92;&quot;:150},{&#92;&quot;animal&#92;&quot;:&#92;&quot;duck&#92;&quot;,&#92;&quot;class&#92;&quot;:&#92;&quot;bird&#92;&quot;,&#92;&quot;habitat&#92;&quot;:&#92;&quot;wetlands&#92;&quot;,&#92;&quot;diet&#92;&quot;:&#92;&quot;omnivore&#92;&quot;,&#92;&quot;lifespan&#92;&quot;:8,&#92;&quot;status&#92;&quot;:&#92;&quot;least concern&#92;&quot;,&#92;&quot;features&#92;&quot;:&#92;&quot;waterproof feathers&#92;&quot;,&#92;&quot;weight&#92;&quot;:3},{&#92;&quot;animal&#92;&quot;:&#92;&quot;elephant&#92;&quot;,&#92;&quot;class&#92;&quot;:&#92;&quot;mammal&#92;&quot;,&#92;&quot;habitat&#92;&quot;:&#92;&quot;savannah&#92;&quot;,&#92;&quot;diet&#92;&quot;:&#92;&quot;herbivore&#92;&quot;,&#92;&quot;lifespan&#92;&quot;:60,&#92;&quot;status&#92;&quot;:&#92;&quot;endangered&#92;&quot;,&#92;&quot;features&#92;&quot;:&#92;&quot;large ears and trunk&#92;&quot;,&#92;&quot;weight&#92;&quot;:8000},{&#92;&quot;animal&#92;&quot;:&#92;&quot;ibis&#92;&quot;,&#92;&quot;class&#92;&quot;:&#92;&quot;bird&#92;&quot;,&#92;&quot;habitat&#92;&quot;:&#92;&quot;wetlands&#92;&quot;,&#92;&quot;diet&#92;&quot;:&#92;&quot;omnivore&#92;&quot;,&#92;&quot;lifespan&#92;&quot;:16,&#92;&quot;status&#92;&quot;:&#92;&quot;least concern&#92;&quot;,&#92;&quot;features&#92;&quot;:&#92;&quot;long, curved bill&#92;&quot;,&#92;&quot;weight&#92;&quot;:1},{&#92;&quot;animal&#92;&quot;:&#92;&quot;impala&#92;&quot;,&#92;&quot;class&#92;&quot;:&#92;&quot;mammal&#92;&quot;,&#92;&quot;habitat&#92;&quot;:&#92;&quot;savannah&#92;&quot;,&#92;&quot;diet&#92;&quot;:&#92;&quot;herbivore&#92;&quot;,&#92;&quot;lifespan&#92;&quot;:12,&#92;&quot;status&#92;&quot;:&#92;&quot;least concern&#92;&quot;,&#92;&quot;features&#92;&quot;:&#92;&quot;long, curved horns&#92;&quot;,&#92;&quot;weight&#92;&quot;:70},{&#92;&quot;animal&#92;&quot;:&#92;&quot;kudu&#92;&quot;,&#92;&quot;class&#92;&quot;:&#92;&quot;mammal&#92;&quot;,&#92;&quot;habitat&#92;&quot;:&#92;&quot;savannah&#92;&quot;,&#92;&quot;diet&#92;&quot;:&#92;&quot;herbivore&#92;&quot;,&#92;&quot;lifespan&#92;&quot;:15,&#92;&quot;status&#92;&quot;:&#92;&quot;least concern&#92;&quot;,&#92;&quot;features&#92;&quot;:&#92;&quot;spiral horns&#92;&quot;,&#92;&quot;weight&#92;&quot;:250},{&#92;&quot;animal&#92;&quot;:&#92;&quot;narwhal&#92;&quot;,&#92;&quot;class&#92;&quot;:&#92;&quot;mammal&#92;&quot;,&#92;&quot;habitat&#92;&quot;:&#92;&quot;arctic ocean&#92;&quot;,&#92;&quot;diet&#92;&quot;:&#92;&quot;carnivore&#92;&quot;,&#92;&quot;lifespan&#92;&quot;:40,&#92;&quot;status&#92;&quot;:&#92;&quot;near threatened&#92;&quot;,&#92;&quot;features&#92;&quot;:&#92;&quot;long, spiral tusk&#92;&quot;,&#92;&quot;weight&#92;&quot;:null},{&#92;&quot;animal&#92;&quot;:&#92;&quot;panda&#92;&quot;,&#92;&quot;class&#92;&quot;:&#92;&quot;mammal&#92;&quot;,&#92;&quot;habitat&#92;&quot;:&#92;&quot;forests&#92;&quot;,&#92;&quot;diet&#92;&quot;:&#92;&quot;herbivore&#92;&quot;,&#92;&quot;lifespan&#92;&quot;:20,&#92;&quot;status&#92;&quot;:&#92;&quot;vulnerable&#92;&quot;,&#92;&quot;features&#92;&quot;:&#92;&quot;black and white coloration&#92;&quot;,&#92;&quot;weight&#92;&quot;:100},{&#92;&quot;animal&#92;&quot;:&#92;&quot;polar bear&#92;&quot;,&#92;&quot;class&#92;&quot;:&#92;&quot;mammal&#92;&quot;,&#92;&quot;habitat&#92;&quot;:&#92;&quot;arctic&#92;&quot;,&#92;&quot;diet&#92;&quot;:&#92;&quot;carnivore&#92;&quot;,&#92;&quot;lifespan&#92;&quot;:25,&#92;&quot;status&#92;&quot;:&#92;&quot;vulnerable&#92;&quot;,&#92;&quot;features&#92;&quot;:&#92;&quot;thick fur and blubber&#92;&quot;,&#92;&quot;weight&#92;&quot;:720},{&#92;&quot;animal&#92;&quot;:&#92;&quot;ray&#92;&quot;,&#92;&quot;class&#92;&quot;:&#92;&quot;fish&#92;&quot;,&#92;&quot;habitat&#92;&quot;:&#92;&quot;oceans&#92;&quot;,&#92;&quot;diet&#92;&quot;:&#92;&quot;carnivore&#92;&quot;,&#92;&quot;lifespan&#92;&quot;:20,&#92;&quot;status&#92;&quot;:&#92;&quot;&#92;&quot;,&#92;&quot;features&#92;&quot;:&#92;&quot;flat, disc-shaped body&#92;&quot;,&#92;&quot;weight&#92;&quot;:90}]&quot;' data-total-rows='10' data-total-columns='8' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='true' data-page-size='10' data-field-types='[[&quot;animal&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;class&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;habitat&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;diet&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;lifespan&quot;,[&quot;integer&quot;,&quot;i64&quot;]],[&quot;status&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;features&quot;,[&quot;string&quot;,&quot;str&quot;]],[&quot;weight&quot;,[&quot;integer&quot;,&quot;i64&quot;]]]' data-show-filters='true' data-show-download='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='true' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
           }
         }
       ],
       "console": []
     },
     {
-      "id": "lEQa",
+      "id": "PKri",
       "code_hash": "2e9a108c95aef4a107bc8de162fbd329",
       "outputs": [
         {
           "type": "data",
           "data": {
-            "text/html": "<marimo-ui-element object-id='lEQa-0' random-id='e64c70c7-8e27-129a-4954-c1411d9a629d'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;animal&#92;&quot;:&#92;&quot;dolphin&#92;&quot;},{&#92;&quot;animal&#92;&quot;:&#92;&quot;duck&#92;&quot;},{&#92;&quot;animal&#92;&quot;:&#92;&quot;elephant&#92;&quot;},{&#92;&quot;animal&#92;&quot;:&#92;&quot;ibis&#92;&quot;},{&#92;&quot;animal&#92;&quot;:&#92;&quot;impala&#92;&quot;},{&#92;&quot;animal&#92;&quot;:&#92;&quot;kudu&#92;&quot;},{&#92;&quot;animal&#92;&quot;:&#92;&quot;narwhal&#92;&quot;},{&#92;&quot;animal&#92;&quot;:&#92;&quot;panda&#92;&quot;},{&#92;&quot;animal&#92;&quot;:&#92;&quot;polar bear&#92;&quot;},{&#92;&quot;animal&#92;&quot;:&#92;&quot;ray&#92;&quot;}]&quot;' data-total-rows='10' data-total-columns='1' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='true' data-page-size='10' data-field-types='[[&quot;animal&quot;,[&quot;string&quot;,&quot;str&quot;]]]' data-show-filters='true' data-show-download='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='true' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+            "text/html": "<marimo-ui-element object-id='PKri-0' random-id='d356032e-0a34-fbdb-44dc-37311e0b8a11'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;animal&#92;&quot;:&#92;&quot;dolphin&#92;&quot;},{&#92;&quot;animal&#92;&quot;:&#92;&quot;duck&#92;&quot;},{&#92;&quot;animal&#92;&quot;:&#92;&quot;elephant&#92;&quot;},{&#92;&quot;animal&#92;&quot;:&#92;&quot;ibis&#92;&quot;},{&#92;&quot;animal&#92;&quot;:&#92;&quot;impala&#92;&quot;},{&#92;&quot;animal&#92;&quot;:&#92;&quot;kudu&#92;&quot;},{&#92;&quot;animal&#92;&quot;:&#92;&quot;narwhal&#92;&quot;},{&#92;&quot;animal&#92;&quot;:&#92;&quot;panda&#92;&quot;},{&#92;&quot;animal&#92;&quot;:&#92;&quot;polar bear&#92;&quot;},{&#92;&quot;animal&#92;&quot;:&#92;&quot;ray&#92;&quot;}]&quot;' data-total-rows='10' data-total-columns='1' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='true' data-page-size='10' data-field-types='[[&quot;animal&quot;,[&quot;string&quot;,&quot;str&quot;]]]' data-show-filters='true' data-show-download='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='true' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
           }
         }
       ],
       "console": []
     },
     {
-      "id": "qrKb",
+      "id": "Xref",
       "code_hash": "a20deef862128735a81c4ac2bbb2a2bd",
       "outputs": [
         {
@@ -96,7 +96,7 @@
       "console": []
     },
     {
-      "id": "Rael",
+      "id": "SFPL",
       "code_hash": "31e6b731d7c861f960e003c374c4b795",
       "outputs": [
         {
@@ -109,7 +109,7 @@
       "console": []
     },
     {
-      "id": "sROE",
+      "id": "BYtC",
       "code_hash": "a36ba55de3cd9931d84ffc921604914f",
       "outputs": [
         {
@@ -122,20 +122,20 @@
       "console": []
     },
     {
-      "id": "uOxu",
+      "id": "RGSE",
       "code_hash": "6eccc6a8d3edd28081f83f148989f419",
       "outputs": [
         {
           "type": "data",
           "data": {
-            "text/html": "<marimo-ui-element object-id='uOxu-0' random-id='16b888f8-8fc2-8b43-140a-3c7fb5feca5f'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;sales&#92;&quot;:150.0},{&#92;&quot;sales&#92;&quot;:300.0},{&#92;&quot;sales&#92;&quot;:250.0}]&quot;' data-total-rows='3' data-total-columns='1' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='true' data-page-size='10' data-field-types='[[&quot;sales&quot;,[&quot;number&quot;,&quot;f64&quot;]]]' data-show-filters='true' data-show-download='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+            "text/html": "<marimo-ui-element object-id='RGSE-0' random-id='030eb0ed-a81b-2b60-2adc-386f7b095113'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;sales&#92;&quot;:150.0},{&#92;&quot;sales&#92;&quot;:300.0},{&#92;&quot;sales&#92;&quot;:250.0}]&quot;' data-total-rows='3' data-total-columns='1' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='true' data-page-size='10' data-field-types='[[&quot;sales&quot;,[&quot;number&quot;,&quot;f64&quot;]]]' data-show-filters='true' data-show-download='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
           }
         }
       ],
       "console": []
     },
     {
-      "id": "vqPD",
+      "id": "Kclp",
       "code_hash": "0893929e4f2e80bda06a1fe7ffa3165b",
       "outputs": [
         {
@@ -148,9 +148,173 @@
       "console": []
     },
     {
-      "id": "usTj",
-      "code_hash": null,
-      "outputs": [],
+      "id": "AgSV",
+      "code_hash": "9c74f8f6aa237b3e1dabb97f9ee31816",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h2 id=\"data-types\">Data Types</h2>\n<span class=\"paragraph\">Working with data types</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "Xerf",
+      "code_hash": "5c5ad993bb4b8a22a037e9cfa5a3055c",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h3 id=\"missing-values\">Missing Values</h3>\n<span class=\"paragraph\">Working with missing values</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "NJLD",
+      "code_hash": "80fa106e8f8cf97499625963c2db485e",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='NJLD-0' random-id='08af546f-3645-271f-6acc-da3fbcee2b78'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;value&#92;&quot;:null,&#92;&quot;filled_with_single&#92;&quot;:-1},{&#92;&quot;value&#92;&quot;:2,&#92;&quot;filled_with_single&#92;&quot;:2},{&#92;&quot;value&#92;&quot;:3,&#92;&quot;filled_with_single&#92;&quot;:3},{&#92;&quot;value&#92;&quot;:4,&#92;&quot;filled_with_single&#92;&quot;:4},{&#92;&quot;value&#92;&quot;:null,&#92;&quot;filled_with_single&#92;&quot;:-1},{&#92;&quot;value&#92;&quot;:null,&#92;&quot;filled_with_single&#92;&quot;:-1},{&#92;&quot;value&#92;&quot;:7,&#92;&quot;filled_with_single&#92;&quot;:7},{&#92;&quot;value&#92;&quot;:8,&#92;&quot;filled_with_single&#92;&quot;:8},{&#92;&quot;value&#92;&quot;:9,&#92;&quot;filled_with_single&#92;&quot;:9},{&#92;&quot;value&#92;&quot;:null,&#92;&quot;filled_with_single&#92;&quot;:-1}]&quot;' data-total-rows='10' data-total-columns='2' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='true' data-page-size='10' data-field-types='[[&quot;value&quot;,[&quot;integer&quot;,&quot;i64&quot;]],[&quot;filled_with_single&quot;,[&quot;integer&quot;,&quot;i64&quot;]]]' data-show-filters='true' data-show-download='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='true' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "emfo",
+      "code_hash": "00837674323b8e789035e24fa69f950f",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">Filling missing values with <em>fill strategy</em>.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "Ippf",
+      "code_hash": "3a33905b69658badb4cbde7c7ba08625",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='Ippf-0' random-id='98be5bab-56af-e136-7647-dc3e0bdc83b1'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;value&#92;&quot;:null,&#92;&quot;forward&#92;&quot;:null,&#92;&quot;backward&#92;&quot;:2,&#92;&quot;min&#92;&quot;:2,&#92;&quot;max&#92;&quot;:9,&#92;&quot;mean&#92;&quot;:5,&#92;&quot;zero&#92;&quot;:0,&#92;&quot;one&#92;&quot;:1},{&#92;&quot;value&#92;&quot;:2,&#92;&quot;forward&#92;&quot;:2,&#92;&quot;backward&#92;&quot;:2,&#92;&quot;min&#92;&quot;:2,&#92;&quot;max&#92;&quot;:2,&#92;&quot;mean&#92;&quot;:2,&#92;&quot;zero&#92;&quot;:2,&#92;&quot;one&#92;&quot;:2},{&#92;&quot;value&#92;&quot;:3,&#92;&quot;forward&#92;&quot;:3,&#92;&quot;backward&#92;&quot;:3,&#92;&quot;min&#92;&quot;:3,&#92;&quot;max&#92;&quot;:3,&#92;&quot;mean&#92;&quot;:3,&#92;&quot;zero&#92;&quot;:3,&#92;&quot;one&#92;&quot;:3},{&#92;&quot;value&#92;&quot;:4,&#92;&quot;forward&#92;&quot;:4,&#92;&quot;backward&#92;&quot;:4,&#92;&quot;min&#92;&quot;:4,&#92;&quot;max&#92;&quot;:4,&#92;&quot;mean&#92;&quot;:4,&#92;&quot;zero&#92;&quot;:4,&#92;&quot;one&#92;&quot;:4},{&#92;&quot;value&#92;&quot;:null,&#92;&quot;forward&#92;&quot;:4,&#92;&quot;backward&#92;&quot;:7,&#92;&quot;min&#92;&quot;:2,&#92;&quot;max&#92;&quot;:9,&#92;&quot;mean&#92;&quot;:5,&#92;&quot;zero&#92;&quot;:0,&#92;&quot;one&#92;&quot;:1},{&#92;&quot;value&#92;&quot;:null,&#92;&quot;forward&#92;&quot;:4,&#92;&quot;backward&#92;&quot;:7,&#92;&quot;min&#92;&quot;:2,&#92;&quot;max&#92;&quot;:9,&#92;&quot;mean&#92;&quot;:5,&#92;&quot;zero&#92;&quot;:0,&#92;&quot;one&#92;&quot;:1},{&#92;&quot;value&#92;&quot;:7,&#92;&quot;forward&#92;&quot;:7,&#92;&quot;backward&#92;&quot;:7,&#92;&quot;min&#92;&quot;:7,&#92;&quot;max&#92;&quot;:7,&#92;&quot;mean&#92;&quot;:7,&#92;&quot;zero&#92;&quot;:7,&#92;&quot;one&#92;&quot;:7},{&#92;&quot;value&#92;&quot;:8,&#92;&quot;forward&#92;&quot;:8,&#92;&quot;backward&#92;&quot;:8,&#92;&quot;min&#92;&quot;:8,&#92;&quot;max&#92;&quot;:8,&#92;&quot;mean&#92;&quot;:8,&#92;&quot;zero&#92;&quot;:8,&#92;&quot;one&#92;&quot;:8},{&#92;&quot;value&#92;&quot;:9,&#92;&quot;forward&#92;&quot;:9,&#92;&quot;backward&#92;&quot;:9,&#92;&quot;min&#92;&quot;:9,&#92;&quot;max&#92;&quot;:9,&#92;&quot;mean&#92;&quot;:9,&#92;&quot;zero&#92;&quot;:9,&#92;&quot;one&#92;&quot;:9},{&#92;&quot;value&#92;&quot;:null,&#92;&quot;forward&#92;&quot;:9,&#92;&quot;backward&#92;&quot;:null,&#92;&quot;min&#92;&quot;:2,&#92;&quot;max&#92;&quot;:9,&#92;&quot;mean&#92;&quot;:5,&#92;&quot;zero&#92;&quot;:0,&#92;&quot;one&#92;&quot;:1}]&quot;' data-total-rows='10' data-total-columns='8' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='true' data-page-size='10' data-field-types='[[&quot;value&quot;,[&quot;integer&quot;,&quot;i64&quot;]],[&quot;forward&quot;,[&quot;integer&quot;,&quot;i64&quot;]],[&quot;backward&quot;,[&quot;integer&quot;,&quot;i64&quot;]],[&quot;min&quot;,[&quot;integer&quot;,&quot;i64&quot;]],[&quot;max&quot;,[&quot;integer&quot;,&quot;i64&quot;]],[&quot;mean&quot;,[&quot;integer&quot;,&quot;i64&quot;]],[&quot;zero&quot;,[&quot;integer&quot;,&quot;i64&quot;]],[&quot;one&quot;,[&quot;integer&quot;,&quot;i64&quot;]]]' data-show-filters='true' data-show-download='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='true' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "UUyD",
+      "code_hash": "4cd95d5e4a6e06497f48878d5c0d6eb8",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h2 id=\"data-type-conversion\">Data Type Conversion</h2>\n<span class=\"paragraph\">Converting between different data types</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "nntY",
+      "code_hash": "98ffd14dedcf6e7fa367f234cbcd0742",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": [
+        {
+          "type": "stream",
+          "name": "stdout",
+          "text": "shape: (3, 1)\n\u250c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2510\n\u2502 id    \u2502\n\u2502 ---   \u2502\n\u2502 str   \u2502\n\u255e\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2561\n\u2502 10000 \u2502\n\u2502 20000 \u2502\n\u2502 30000 \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\nEstimated size: 15 bytes\n",
+          "mimetype": "text/plain"
+        }
+      ]
+    },
+    {
+      "id": "Vuvr",
+      "code_hash": "6fb4e7499d0caa6c21972243e57ef288",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">Converting to a different data type and see the amount of saved memory: from 15 to 6 bytes.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "DsAH",
+      "code_hash": "4ac551209fa4c7ef0ead394cf58560c7",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": [
+        {
+          "type": "stream",
+          "name": "stdout",
+          "text": "shape: (3, 1)\n\u250c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2510\n\u2502 id    \u2502\n\u2502 ---   \u2502\n\u2502 u16   \u2502\n\u255e\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2561\n\u2502 10000 \u2502\n\u2502 20000 \u2502\n\u2502 30000 \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\nEstimated size: 6 bytes\n",
+          "mimetype": "text/plain"
+        }
+      ]
+    },
+    {
+      "id": "jvtr",
+      "code_hash": "e3fbaa0fc3b581fb5ab2b2a07b2f919c",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='jvtr-0' random-id='27aba962-7244-b2c4-f19f-745d72fc980b'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;id&#92;&quot;:10000,&#92;&quot;value&#92;&quot;:1,&#92;&quot;value2&#92;&quot;:1},{&#92;&quot;id&#92;&quot;:20000,&#92;&quot;value&#92;&quot;:2,&#92;&quot;value2&#92;&quot;:2},{&#92;&quot;id&#92;&quot;:30000,&#92;&quot;value&#92;&quot;:3,&#92;&quot;value2&#92;&quot;:3}]&quot;' data-total-rows='3' data-total-columns='3' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='true' data-page-size='10' data-field-types='[[&quot;id&quot;,[&quot;integer&quot;,&quot;u16&quot;]],[&quot;value&quot;,[&quot;integer&quot;,&quot;u16&quot;]],[&quot;value2&quot;,[&quot;integer&quot;,&quot;u16&quot;]]]' data-show-filters='true' data-show-download='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "rCdS",
+      "code_hash": "9a89572214bc37d97d5d20c1e61758ae",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">Using a <code>dictionay</code> to convert different columns to different data types</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "FWnf",
+      "code_hash": "e7847803be83cddae36c5e23696bf51b",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='FWnf-0' random-id='127655e8-ed72-7c65-e637-dddac3e617f1'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;id&#92;&quot;:10000,&#92;&quot;value&#92;&quot;:1.0,&#92;&quot;value2&#92;&quot;:1},{&#92;&quot;id&#92;&quot;:20000,&#92;&quot;value&#92;&quot;:2.0,&#92;&quot;value2&#92;&quot;:2},{&#92;&quot;id&#92;&quot;:30000,&#92;&quot;value&#92;&quot;:3.0,&#92;&quot;value2&#92;&quot;:3}]&quot;' data-total-rows='3' data-total-columns='3' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='true' data-page-size='10' data-field-types='[[&quot;id&quot;,[&quot;integer&quot;,&quot;u16&quot;]],[&quot;value&quot;,[&quot;number&quot;,&quot;f32&quot;]],[&quot;value2&quot;,[&quot;integer&quot;,&quot;u8&quot;]]]' data-show-filters='true' data-show-download='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
       "console": []
     }
   ]
