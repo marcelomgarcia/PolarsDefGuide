@@ -1,25 +1,20 @@
 import marimo
 
-__generated_with = "0.18.4"
+__generated_with = "0.19.4"
 app = marimo.App(width="medium")
 
 
 @app.cell
 def _():
     import marimo as mo
-    return (mo,)
-
-
-@app.cell
-def _():
     import polars as pl
-    return (pl,)
+    return mo, pl
 
 
 @app.cell
 def _(mo):
     mo.md(r"""
-    # Pandas to Polars
+    # Polars
     """)
     return
 
@@ -110,7 +105,6 @@ def _(pl):
     missing_df
 
     missing_df.with_columns(filled_with_single=pl.col("value").fill_null(-1))
-
 
     return (missing_df,)
 
